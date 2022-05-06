@@ -1,1 +1,0 @@
-"All files access permission" is required for the internal "app update" and "delete downloads library video function" for the reason that the permission of "Access to all files" is required. A lot of people ask questions about many permissions. We need the above permission for function behavior like this.
